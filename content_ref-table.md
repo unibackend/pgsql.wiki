@@ -16,10 +16,12 @@
 ## List of entities
 
 ### categories (entity_id = 1)
-> content_id  unique ID of the category
-> parent_id   content_id of the parent category (0 for top-level)
-> index_scan bit mask
->> 1 bit = actual
+* content_id: unique ID of the category
+* parent_id:  content_id of the parent category (0 for top-level)
+* index_scan bit mask
+> 63..0 bits: reserved
+> 1 bit = actual
+
 
 ### filter types (entity_id = 2)
 
