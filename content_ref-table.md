@@ -20,11 +20,14 @@
 * parent_id:  content_id of the parent category (0 for top-level)
 * index_scan bit mask
 > 63..0 bits: reserved
-
-> 1 bit = actual
+* jdesc (json attributes)
+> "name": "<category name>"
+>
+> "desc": "<category description>"
 
 
 ### filter types (entity_id = 2)
+
 
 ### categories (entity_id = 2)
 
