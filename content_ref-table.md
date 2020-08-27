@@ -34,13 +34,3 @@
 > 2  filter types
 > 100000 .. 999999  filter values for each filter type as specified in "content_id" for entity_id = 2
 
-### content_id
-
-
-### parent_id
-
-
-### index_scan 
-
-
-### jdesc 
