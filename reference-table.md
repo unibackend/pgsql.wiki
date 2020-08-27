@@ -3,15 +3,15 @@
 * content_id (integer, NOT NULL)
 * parent_id  (integer, NOT NULL)
 * index_scan (bigint)
-* jdesc (jsonb)
+* json_data jsonb)
 
 ### Primary key:
 
-* content_ref_pkey (entity_id, content_id) INCLUDE(parent_id, index_scan)
+* reference_pkey (entity_id, content_id) INCLUDE(parent_id, index_scan)
 
 ### Indexes:
 
-* BTREE content_ref_parent_index (entity_id, parent_id) INCLUDE(content_id, index_scan)
+* BTREE reference_parent_index (entity_id, parent_id) INCLUDE(content_id, index_scan)
 
 ## List of entities
 
@@ -20,7 +20,7 @@
 * parent_id:  content_id of the parent category (0 for top-level)
 * index_scan bit mask
 > 63..0 bits: reserved
-* jdesc (json attributes)
+* json_data (json attributes)
 > `"name"` category name  
 > `"desc"` category description  
 
@@ -29,7 +29,7 @@
 * parent_id:  content_id of the parent category (0 for top-level)
 * index_scan bit mask
 > 63..0 bits: reserved
-* jdesc (json attributes)
+* json_data (json attributes)
 > `"name"` category name  
 > `"desc"` category description  
 
