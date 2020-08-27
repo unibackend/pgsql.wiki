@@ -20,6 +20,7 @@
 * parent_id:  content_id of the parent category (0 for top-level)
 * index_scan bit mask
 > 63..0 bits: reserved
+
 > 1 bit = actual
 
 
