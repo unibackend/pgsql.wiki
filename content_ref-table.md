@@ -21,9 +21,8 @@
 * index_scan bit mask
 > 63..0 bits: reserved
 * jdesc (json attributes)
-> "name": "<category name>"
->
-> "desc": "<category description>"
+> "name": "category name"`set`
+> "desc": "category description"
 
 
 ### filter types (entity_id = 2)
