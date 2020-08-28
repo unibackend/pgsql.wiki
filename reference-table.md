@@ -21,13 +21,13 @@
 * index_scan bit mask
 > 63..0 bits: reserved
 * json_data (json attributes)
-> `"name"` category name  
+> `"name"` category name (e.g. "Computers")
 > `"desc"` category description  
-> `"filters"` array of filter type IDs (entity_id = 12)
+> `"filters"` array of filter IDs (entity_id = 12)
 
 
-### filter name (entity_id = 12)
-* content_id: unique ID of the filter name (starting with 100,000)
+### filter names (entity_id = 12)
+* content_id: unique ID of the filter name (starting with 100,000), e.g. "Brand", "Weight"
 * parent_id:  0
 * index_scan bit mask
 > 63..0 bits: reserved
@@ -44,5 +44,5 @@
 * index_scan bit mask
 > 63..0 bits: reserved
 * json_data (json attributes)
-> `"name"` filter value  
+> `"name"` filter value   (e.g. "100 - 200 g", "200 - 500 g")
 > `"desc"` filter description   
