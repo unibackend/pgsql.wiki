@@ -44,5 +44,5 @@
 * index_scan bit mask
 > 63..0 bits: reserved
 * json_data (json attributes)
-> `"name"` filter value
-> `"desc"` filter description  
+> `"name"` filter value  
+> `"desc"` filter description   
