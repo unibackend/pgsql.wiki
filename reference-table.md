@@ -16,11 +16,11 @@
 ## List of entities
 
 ### categories (entity_id = 11)
-* content_id: unique ID of the category
-* parent_id:  content_id of the parent category (0 for top-level)
-* index_scan bit mask
+* _content_id_: unique ID of the category
+* _parent_id_:  content_id of the parent category (0 for top-level)
+* _index_scan _bit mask
 > 63..0 bits: reserved
-* json_data (json attributes)
+* _json_data _(json attributes)
 > `"name"` category name (e.g. "Computers")  
 > `"desc"` category description  
 > `"filters"` array of filter IDs (entity_id = 12)
