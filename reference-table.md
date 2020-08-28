@@ -21,7 +21,7 @@
 * index_scan bit mask
 > 63..0 bits: reserved
 * json_data (json attributes)
-> `"name"` category name (e.g. "Computers")
+> `"name"` category name (e.g. "Computers")  
 > `"desc"` category description  
 > `"filters"` array of filter IDs (entity_id = 12)
 
