@@ -16,33 +16,33 @@
 ## List of entities
 
 ### categories (entity_id = 11)
-* _content_id_: unique ID of the category
-* _parent_id_:  content_id of the parent category (0 for top-level)
-* _index_scan _bit mask
+* _content_id_ unique ID of the category
+* _parent_id_  content_id of the parent category (0 for top-level)
+* _index_scan_ bit mask
 > 63..0 bits: reserved
-* _json_data _(json attributes)
+* _json_data_ (json attributes)
 > `"name"` category name (e.g. "Computers")  
 > `"desc"` category description  
 > `"filters"` array of filter IDs (entity_id = 12)
 
 
 ### filter names (entity_id = 12)
-* content_id: unique ID of the filter name (starting with 100,000), e.g. "Brand", "Weight"
-* parent_id:  0
-* index_scan bit mask
+* _content_id_ unique ID of the filter name (starting with 100,000), e.g. "Brand", "Weight"
+* _parent_id_  0
+* _index_scan_ bit mask
 > 63..0 bits: reserved
-* json_data (json attributes)
+* _json_data_ (json attributes)
 > `"name"` filter name  
 > `"desc"` filter description  
 > `"type"` 1 = checkbox, 2 = radio button, 11 = min-max price
   
 
 ### filter values (entity_id = 100000 .. 999999)
-* entity_id: content_id of the filter name (entity_id = 12)
-* content_id: sequential ID of the filter value
-* parent_id:  0
-* index_scan bit mask
+* _entity_id_ content_id of the filter name (entity_id = 12)
+* _content_id_ sequential ID of the filter value
+* _parent_id_  0
+* _index_scan_ bit mask
 > 63..0 bits: reserved
-* json_data (json attributes)
+* _json_data_ (json attributes)
 > `"name"` filter value   (e.g. "100 - 200 g", "200 - 500 g")  
 > `"desc"` filter description   
