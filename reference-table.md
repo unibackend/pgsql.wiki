@@ -16,9 +16,9 @@
 ## List of entities
 
 ### categories (entity_id = 11)
-* _content_id_ unique ID of the category
-* _parent_id_  content_id of the parent category (0 for top-level)
-* _index_scan_ bit mask
+* **content_id** unique ID of the category
+* **parent_id**  content_id of the parent category (0 for top-level)
+* **index_scan** bit mask
 > 63..0 bits: reserved
 * _json_data_ (json attributes)
 > `"name"` category name (e.g. "Computers")  
@@ -40,7 +40,7 @@
 ### filter values (entity_id = 100000 .. 999999)
 * _entity_id_ content_id of the filter name (entity_id = 12)
 * _content_id_ sequential ID of the filter value
-* _parent_id_  0
+* _parent_id_ = 0
 * _index_scan_ bit mask
 > 63..0 bits: reserved
 * _json_data_ (json attributes)
