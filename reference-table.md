@@ -23,7 +23,7 @@
 * **json_data** (json attributes)
 > `"name"` category name (e.g. "Computers")  
 > `"desc"` category description  
-> `"filters"` array of filter IDs (entity_id = 12)
+> `"filters"` array of filter IDs (entity_id = 12), e.g. [25, 80]
 
 
 ### filter names (entity_id = 12)
