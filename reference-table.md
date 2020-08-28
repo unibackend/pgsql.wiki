@@ -44,5 +44,5 @@
 * index_scan bit mask
 > 63..0 bits: reserved
 * json_data (json attributes)
-> `"name"` filter value   (e.g. "100 - 200 g", "200 - 500 g")
+> `"name"` filter value   (e.g. "100 - 200 g", "200 - 500 g")  
 > `"desc"` filter description   
