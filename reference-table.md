@@ -23,17 +23,26 @@
 * json_data (json attributes)
 > `"name"` category name  
 > `"desc"` category description  
+> `"filters"` array of filter type IDs (entity_id = 12)
 
-### filter types (entity_id = 12)
-* content_id: unique ID of the filter type
-* parent_id:  content_id of the parent category (0 for top-level)
+
+### filter name (entity_id = 12)
+* content_id: unique ID of the filter name (starting with 100,000)
+* parent_id:  0
 * index_scan bit mask
 > 63..0 bits: reserved
 * json_data (json attributes)
-> `"name"` category name  
-> `"desc"` category description  
+> `"name"` filter name  
+> `"desc"` filter description  
+> `"type"` 1 = checkbox, 2 = radio button, 11 = min-max price
+  
 
 ### filter values (entity_id = 100000 .. 999999)
-* entity_id: content_id of the filter type (entity_id = 12)
-
-
+* entity_id: content_id of the filter name (entity_id = 12)
+* content_id: sequential ID of the filter value
+* parent_id:  0
+* index_scan bit mask
+> 63..0 bits: reserved
+* json_data (json attributes)
+> `"name"` filter value
+> `"desc"` filter description  
